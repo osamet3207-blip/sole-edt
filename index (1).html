@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLE EDT | Endüstriyel Tedarik, Hijyen, Kağıt & Sarf Malzemeleri</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sole: {
+                            red: '#E10600',
+                            darkred: '#B30000',
+                            dark: '#0E0E10',
+                            gray: '#18181B',
+                            light: '#F4F4F6'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #ffffff;
+            color: #0E0E10;
+            overflow-x: hidden;
+        }
+        .skew-badge {
+            transform: skewX(-14deg);
+        }
+        .skew-badge > span {
+            display: inline-block;
+            transform: skewX(14deg);
+        }
+        .hero-slide {
+            transition: opacity 0.8s ease-in-out;
+        }
+        .card-zoom:hover .zoom-target {
+            transform: scale(1.06);
+        }
+        .zoom-target {
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        ::-webkit-scrollbar {
+            width: 7px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0E0E10;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #E10600;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-sole-red selection:text-white">
+
+    <!-- Üst Kurumsal Bilgi Bandı -->
+    <div class="bg-sole-dark text-white text-[11px] py-1.5 border-b border-white/10 hidden md:block">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-6 text-gray-300 font-medium">
+                <span><i class="fa-solid fa-location-dot text-sole-red mr-1.5"></i> Alanya / Antalya — Türkiye Geneli Kurumsal Sevkiyat</span>
+                <span><i class="fa-solid fa-clock text-sole-red mr-1.5"></i> Pzt - Cmt: 08:30 - 18:30</span>
+            </div>
+            <div class="flex items-center gap-5 font-semibold">
+                <a href="https://wa.me/905305767007" target="_blank" class="hover:text-sole-red transition-colors"><i class="fa-brands fa-whatsapp text-sole-red mr-1"></i> +90 530 576 70 07</a>
+                <a href="https://www.instagram.com/sole.edt?dmpr=MTJjdWQyaXVhMWk3OQ==" target="_blank" class="hover:text-sole-red transition-colors"><i class="fa-brands fa-instagram text-sole-red mr-1"></i> @sole.edt</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- İnce Zarif Kırmızı Ana Navigasyon -->
+    <header class="sticky top-0 z-50 bg-sole-red shadow-lg transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-12 sm:h-14">
+                
+                <!-- Özel Geometrik İnce SOLE edt Vektörel Logosu -->
+                <a href="#anasayfa" class="flex items-center group">
+                    <svg width="118" height="44" viewBox="0 0 260 110" fill="none" xmlns="http://www.w3.org/2000/svg" class="group-hover:scale-105 transition-transform duration-300">
+                        <path d="M122 8C105 14 103 26 127 29C148 32 154 40 145 51C150 40 143 34 122 31C97 28 99 13 122 8Z" fill="white"/>
+                        <path d="M127 12C112 17 111 24 131 27C151 29 156 38 147 49C153 39 147 32 128 29C106 27 107 17 127 12Z" fill="white" opacity="0.95"/>
+                        <g stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M76 55H52C47.5 55 44 58 44 62C44 66 47.5 68.5 52 68.5H68C72.5 68.5 76 71 76 75.5C76 80 72.5 83 68 83H44"/>
+                            <rect x="88" y="55" width="34" height="28" rx="9"/>
+                            <path d="M134 55V75C134 79.5 137.5 83 142 83H164"/>
+                            <path d="M206 55H182C177.5 55 174 58.5 174 63V75C174 79.5 177.5 83 182 83H206"/>
+                            <path d="M174 68.5H202"/>
+                        </g>
+                        <g stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M173 96H184C184 93 181.5 91 178.5 91C175 91 173 93.5 173 96.5C173 99.5 175 102 178.5 102H183"/>
+                            <path d="M198 87V102"/>
+                            <path d="M198 93H192.5C190 93 188.5 95 188.5 97.5C188.5 100 190 102 192.5 102H198"/>
+                            <path d="M205 88V99.5C205 101 206 102 207.5 102H210"/>
+                            <path d="M202.5 92.5H209.5"/>
+                        </g>
+                    </svg>
+                </a>
+
+                <!-- Masaüstü Menü -->
+                <nav class="hidden lg:flex items-center space-x-7 text-white font-bold text-[11px] uppercase tracking-widest">
+                    <a href="#anasayfa" class="py-1 border-b-2 border-white">Ana Sayfa</a>
+                    <a href="#faaliyetler" class="py-1 border-b-2 border-transparent hover:border-white transition-all">Faaliyet Alanları</a>
+                    <a href="#katalog" class="py-1 border-b-2 border-transparent hover:border-white transition-all">Ürün Kataloğu</a>
+                    <a href="#kurumsal" class="py-1 border-b-2 border-transparent hover:border-white transition-all">Hakkımızda</a>
+                    <a href="#iletisim" class="py-1 border-b-2 border-transparent hover:border-white transition-all">İletişim</a>
+                </nav>
+
+                <!-- Sağ Sosyal & İletişim İkonları + Mobil Menü -->
+                <div class="flex items-center gap-2">
+                    <a href="https://www.instagram.com/sole.edt?dmpr=MTJjdWQyaXVhMWk3OQ==" target="_blank" title="Instagram" class="w-8 h-8 bg-sole-dark hover:bg-black text-white flex items-center justify-center transition-colors">
+                        <i class="fa-brands fa-instagram text-sm"></i>
+                    </a>
+                    <a href="https://wa.me/905305767007" target="_blank" title="WhatsApp" class="bg-sole-dark hover:bg-black text-white px-3 h-8 font-extrabold text-[11px] uppercase tracking-wider flex items-center gap-1.5 transition-all">
+                        <i class="fa-brands fa-whatsapp text-emerald-400 text-sm"></i>
+                        <span class="hidden sm:inline">WhatsApp</span>
+                    </a>
+                    <button onclick="toggleMobileMenu()" class="lg:hidden text-white w-8 h-8 flex items-center justify-center bg-black/20 hover:bg-black/40 transition-colors">
+                        <i class="fa-solid fa-bars text-base"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobil Açılır Menü -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-sole-dark text-white px-6 py-4 space-y-2.5 border-t border-white/10">
+            <a href="#anasayfa" onclick="toggleMobileMenu()" class="block py-1.5 font-bold text-xs uppercase tracking-wider text-sole-red">Ana Sayfa</a>
+            <a href="#faaliyetler" onclick="toggleMobileMenu()" class="block py-1.5 font-bold text-xs uppercase tracking-wider hover:text-sole-red">Faaliyet Alanları</a>
+            <a href="#katalog" onclick="toggleMobileMenu()" class="block py-1.5 font-bold text-xs uppercase tracking-wider hover:text-sole-red">Ürün Kataloğu</a>
+            <a href="#kurumsal" onclick="toggleMobileMenu()" class="block py-1.5 font-bold text-xs uppercase tracking-wider hover:text-sole-red">Hakkımızda</a>
+            <a href="#iletisim" onclick="toggleMobileMenu()" class="block py-1.5 font-bold text-xs uppercase tracking-wider hover:text-sole-red">İletişim</a>
+        </div>
+    </header>
+
+    <!-- Tam Ekran Dinamik Hero Slider -->
+    <section id="anasayfa" class="relative h-[86vh] min-h-[580px] bg-sole-dark text-white overflow-hidden">
+        <div id="hero-bg-1" class="hero-slide absolute inset-0 opacity-100">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1800&q=80" alt="Endüstriyel Hijyen" class="w-full h-full object-cover opacity-40">
+        </div>
+        <div id="hero-bg-2" class="hero-slide absolute inset-0 opacity-0">
+            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1800&q=80" alt="Lojistik ve Toptan Tedarik" class="w-full h-full object-cover opacity-40">
+        </div>
+
+        <div class="absolute inset-0 bg-gradient-to-r from-sole-dark via-sole-dark/85 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 w-full h-1.5 bg-sole-red"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex flex-col justify-center">
+            <div class="max-w-3xl space-y-6">
+                <div class="inline-block bg-sole-red px-4 py-1.5 skew-badge">
+                    <span class="text-white font-extrabold text-xs uppercase tracking-[0.2em]">SOLE EDT GRUP • EV DIŞI TÜKETİM</span>
+                </div>
+
+                <h1 id="hero-title" class="text-4xl sm:text-6xl lg:text-7xl font-black uppercase leading-[1.05] tracking-tight">
+                    PROFESYONEL <br>
+                    <span class="text-sole-red">HİJYEN & TEDARİK</span> <br>
+                    GÜCÜNÜZ
+                </h1>
+
+                <p id="hero-desc" class="text-gray-300 text-base sm:text-lg max-w-xl font-medium leading-relaxed">
+                    Otel, restoran, kafe, fabrika ve kurumsal işletmeler için endüstriyel kağıt grupları, temizlik ekipmanları, sarf malzemeleri ve kimyasallarda kesintisiz tedarik.
+                </p>
+
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#katalog" class="bg-sole-red hover:bg-sole-darkred text-white font-extrabold px-8 py-4 text-xs sm:text-sm uppercase tracking-widest transition-all flex items-center gap-3 shadow-xl shadow-sole-red/30">
+                        <span>Ürün Kataloğunu İncele</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="https://wa.me/905305767007?text=Merhaba%20SOLE%20EDT,%20kurumsal%20fiyat%20teklifi%20almak%20istiyorum." target="_blank" class="bg-transparent hover:bg-white hover:text-sole-dark border-2 border-white text-white font-extrabold px-8 py-4 text-xs sm:text-sm uppercase tracking-widest transition-all flex items-center gap-2.5">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>Kurumsal Teklif Al</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Slider Kontrol Noktaları -->
+            <div class="absolute bottom-10 right-6 sm:right-10 flex items-center gap-3">
+                <button onclick="setHeroSlide(0)" id="dot-0" class="w-10 h-1.5 bg-sole-red transition-all"></button>
+                <button onclick="setHeroSlide(1)" id="dot-1" class="w-6 h-1.5 bg-white/40 hover:bg-white transition-all"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4 Ana Faaliyet Alanı -->
+    <section id="faaliyetler" class="py-20 bg-sole-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-sole-red font-extrabold text-xs uppercase tracking-[0.25em] block mb-2">UZMANLIK ALANLARIMIZ</span>
+                    <h2 class="text-3xl sm:text-4xl font-black uppercase text-sole-dark tracking-tight">SOLE EDT ÇÖZÜM GRUPLARI</h2>
+                </div>
+                <p class="text-gray-600 text-sm max-w-md font-medium">
+                    Endüstriyel kağıt grubu, profesyonel sarf malzemeleri, temizlik kimyasalları ve kişisel hijyen çözümlerini tek merkezden yönetin.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Grup 1 -->
+                <div onclick="quickFilter('kagit')" class="cursor-pointer group bg-white border-b-4 border-sole-red shadow-md hover:shadow-2xl transition-all duration-300 overflow-hidden card-zoom">
+                    <div class="h-48 overflow-hidden relative bg-sole-dark">
+                        <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover opacity-85 zoom-target" alt="Kağıt Grubu">
+                        <div class="absolute top-4 left-4 bg-sole-red text-white text-xs font-black px-3 py-1 uppercase">01 / KAĞIT</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-black uppercase text-sole-dark group-hover:text-sole-red transition-colors">Peçete & Kağıt Grubu</h3>
+                        <p class="text-xs text-gray-500 mt-2 leading-relaxed">Dispenser havlu, fotoselli havlu, dispenser & garson peçete, jumbo ve içten çekmeli WC kağıtları.</p>
+                        <span class="inline-flex items-center gap-2 text-xs font-extrabold uppercase text-sole-red mt-4">Ürünleri Gör <i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </div>
+
+                <!-- Grup 2: SARF MALZEMELER -->
+                <div onclick="quickFilter('sarf')" class="cursor-pointer group bg-white border-b-4 border-sole-dark hover:border-sole-red shadow-md hover:shadow-2xl transition-all duration-300 overflow-hidden card-zoom">
+                    <div class="h-48 overflow-hidden relative bg-sole-dark">
+                        <img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover opacity-85 zoom-target" alt="Sarf Malzemeler">
+                        <div class="absolute top-4 left-4 bg-sole-dark text-white text-xs font-black px-3 py-1 uppercase">02 / SARF EKİPMAN</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-black uppercase text-sole-dark group-hover:text-sole-red transition-colors">Sarf Malzemeler</h3>
+                        <p class="text-xs text-gray-500 mt-2 leading-relaxed">Temizlik setleri, kat ve çöp arabaları, moplar, fırçalar, çöp kovaları, konteyner ve dispenser aparatları.</p>
+                        <span class="inline-flex items-center gap-2 text-xs font-extrabold uppercase text-sole-red mt-4">Ürünleri Gör <i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </div>
+
+                <!-- Grup 3 -->
+                <div onclick="quickFilter('kimyasal')" class="cursor-pointer group bg-white border-b-4 border-sole-dark hover:border-sole-red shadow-md hover:shadow-2xl transition-all duration-300 overflow-hidden card-zoom">
+                    <div class="h-48 overflow-hidden relative bg-sole-dark">
+                        <img src="https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover opacity-85 zoom-target" alt="Kimyasal">
+                        <div class="absolute top-4 left-4 bg-sole-dark text-white text-xs font-black px-3 py-1 uppercase">03 / KİMYASAL</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-black uppercase text-sole-dark group-hover:text-sole-red transition-colors">Kimyasal</h3>
+                        <p class="text-xs text-gray-500 mt-2 leading-relaxed">Yoğun kıvamlı çamaşır suyu, yağ çözücü, kireç sökücü ve yüzey temizleyici bidonlar.</p>
+                        <span class="inline-flex items-center gap-2 text-xs font-extrabold uppercase text-sole-red mt-4">Ürünleri Gör <i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </div>
+
+                <!-- Grup 4 -->
+                <div onclick="quickFilter('sabun')" class="cursor-pointer group bg-white border-b-4 border-sole-dark hover:border-sole-red shadow-md hover:shadow-2xl transition-all duration-300 overflow-hidden card-zoom">
+                    <div class="h-48 overflow-hidden relative bg-sole-dark">
+                        <img src="https://images.unsplash.com/photo-1584305574647-0cc949a2bb9f?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover opacity-85 zoom-target" alt="Sıvı Sabun">
+                        <div class="absolute top-4 left-4 bg-sole-dark text-white text-xs font-black px-3 py-1 uppercase">04 / KİŞİSEL HİJYEN</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-black uppercase text-sole-dark group-hover:text-sole-red transition-colors">Sıvı & Köpük Sabunlar</h3>
+                        <p class="text-xs text-gray-500 mt-2 leading-relaxed">pH dengeli sedefli sıvı el sabunu, antibakteriyel köpük sabun ve el dezenfektanları.</p>
+                        <span class="inline-flex items-center gap-2 text-xs font-extrabold uppercase text-sole-red mt-4">Ürünleri Gör <i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ürün Kataloğu Bölümü -->
+    <section id="katalog" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-sole-red font-extrabold text-xs uppercase tracking-[0.25em]">KURUMSAL ÜRÜN PORTFÖYÜ</span>
+                <h2 class="text-3xl sm:text-5xl font-black uppercase text-sole-dark mt-2">SOLE EDT ÜRÜN KATALOĞU</h2>
+                <div class="w-20 h-1.5 bg-sole-red mx-auto mt-4"></div>
+                <p class="text-gray-500 text-sm mt-4 font-medium">
+                    Kategorilere ve alt ürün gruplarına göre filtreleyebilir, ürün kartlarına tıklayarak detaylarını inceleyebilirsiniz.
+                </p>
+            </div>
+
+            <!-- Ana Kategori Filtreleri ve Arama Çubuğu -->
+            <div class="bg-sole-dark p-4 sm:p-5 mb-4 flex flex-col lg:flex-row justify-between items-center gap-4 shadow-lg">
+                <div class="flex flex-wrap justify-center gap-2" id="category-buttons">
+                    <button onclick="filterProducts('all', this)" class="cat-btn bg-sole-red text-white px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider transition-all">Tüm Ürünler</button>
+                    <button onclick="filterProducts('kagit', this)" class="cat-btn bg-white/10 text-gray-200 hover:bg-white/20 px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider transition-all">Peçete & Kağıt</button>
+                    <button onclick="filterProducts('sarf', this)" class="cat-btn bg-white/10 text-gray-200 hover:bg-white/20 px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider transition-all">Sarf Malzemeler</button>
+                    <button onclick="filterProducts('kimyasal', this)" class="cat-btn bg-white/10 text-gray-200 hover:bg-white/20 px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider transition-all">Kimyasal</button>
+                    <button onclick="filterProducts('sabun', this)" class="cat-btn bg-white/10 text-gray-200 hover:bg-white/20 px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider transition-all">Sıvı Sabun</button>
+                </div>
+
+                <div class="relative w-full lg:w-72">
+                    <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 text-xs"></i>
+                    <input type="text" id="search-input" onkeyup="searchProducts()" placeholder="Ürün adı veya kod ara..." class="w-full pl-10 pr-4 py-2.5 bg-white text-sole-dark text-xs font-semibold focus:outline-none">
+                </div>
+            </div>
+
+            <!-- Kağıt Grubu Alt Kategori Filtre Bandı -->
+            <div id="sub-category-kagit" class="hidden bg-sole-light p-3 mb-6 border border-gray-200 flex flex-wrap gap-2 items-center">
+                <span class="text-[11px] font-black uppercase text-sole-dark mr-2"><i class="fa-solid fa-layer-group text-sole-red mr-1"></i> Kağıt Grupları:</span>
+                <button onclick="filterSubGroup('all', this)" class="sub-btn bg-sole-dark text-white px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Tümü</button>
+                <button onclick="filterSubGroup('Dispenser Havlu Grubu', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Dispenser Havlu</button>
+                <button onclick="filterSubGroup('Fotoselli Havlu Grubu', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Fotoselli Havlu</button>
+                <button onclick="filterSubGroup('Dispenser Peçete Grubu', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Dispenser Peçete</button>
+                <button onclick="filterSubGroup('Çift Katlı Lüx Peçete Grubu', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Lüx Peçete</button>
+                <button onclick="filterSubGroup('Reference Peçete Grubu', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Masa Peçetesi</button>
+                <button onclick="filterSubGroup('İçten Çekmeli Havlu Grubu', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">İçten Çekmeli Havlu</button>
+                <button onclick="filterSubGroup('Jumbo Tuvalet Kağıdı Grubu', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Jumbo WC</button>
+                <button onclick="filterSubGroup('İçten Çekmeli Tuvalet Kağıdı Grubu', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">İçten Çekmeli WC</button>
+                <button onclick="filterSubGroup('Muayene Masa Örtüsü Grubu', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Muayene Örtüsü</button>
+                <button onclick="filterSubGroup('Ev Tipi Tuvalet Kağıdı & Rulo Havlu', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Ev Tipi WC & Havlu</button>
+                <button onclick="filterSubGroup('Klozet Kapak Örtüsü', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Klozet Kapak Örtüsü</button>
+            </div>
+
+            <!-- Sarf Malzemeler Alt Kategori Filtre Bandı -->
+            <div id="sub-category-sarf" class="hidden bg-sole-light p-3 mb-6 border border-gray-200 flex flex-wrap gap-2 items-center">
+                <span class="text-[11px] font-black uppercase text-sole-dark mr-2"><i class="fa-solid fa-toolbox text-sole-red mr-1"></i> Sarf Grupları:</span>
+                <button onclick="filterSubGroup('all', this)" class="sub-btn bg-sole-dark text-white px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Tümü</button>
+                <button onclick="filterSubGroup('Endüstriyel Temizlik Setleri', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Temizlik Setleri</button>
+                <button onclick="filterSubGroup('Kat & Çöp Arabaları', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Kat & Çöp Arabaları</button>
+                <button onclick="filterSubGroup('Yer & Cam Temizleme Ekipmanları', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Yer & Cam Çeksil</button>
+                <button onclick="filterSubGroup('Teleskopik & Normal Sap Grubu', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Sap & Teleskop</button>
+                <button onclick="filterSubGroup('Islak & Nemli Mop Grubu', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Moplar</button>
+                <button onclick="filterSubGroup('Mop Aparatları & Faraş Grubu', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Aparat & Faraş</button>
+                <button onclick="filterSubGroup('Temizlik & Medikal Kovalar', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Temizlik & Medikal Kova</button>
+                <button onclick="filterSubGroup('Çöp Kovaları & Sıfır Atık', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Çöp & Sıfır Atık Kovası</button>
+                <button onclick="filterSubGroup('Endüstriyel Konteyner Grubu', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Konteynerler</button>
+                <button onclick="filterSubGroup('Krom Çöp Kovaları & Küllükler', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Krom Kova & Küllük</button>
+                <button onclick="filterSubGroup('Bez, Fırça & Zemin Pedleri', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Bez, Fırça & Ped</button>
+                <button onclick="filterSubGroup('Islak Hacim Dispenser Ekipmanları', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Dispenser Aparatları</button>
+                <button onclick="filterSubGroup('Eldiven, Sünger & Koku Gidericiler', this)" class="sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all">Eldiven, Sünger & Koku</button>
+            </div>
+
+            <!-- Ürün Sayacı -->
+            <div class="mb-6 flex justify-between items-center text-xs font-bold text-gray-500">
+                <span id="product-count">Toplam ürün listeleniyor...</span>
+                <span class="text-sole-red uppercase"><i class="fa-solid fa-circle-info mr-1"></i> Detay için ürüne tıklayın</span>
+            </div>
+
+            <!-- Ürün Listesi Grid -->
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- JavaScript ile dinamik doldurulacak -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Kurumsal İstatistik Bandı (SOLE EDT GRUP) -->
+    <section class="bg-sole-red text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center divide-y sm:divide-y-0 sm:divide-x divide-white/20">
+                <div class="pt-4 sm:pt-0">
+                    <span class="text-4xl sm:text-5xl font-black block">+250</span>
+                    <span class="text-xs font-bold uppercase tracking-widest text-white/90 mt-2 block">Aktif Ürün Çeşidi</span>
+                </div>
+                <div class="pt-4 sm:pt-0">
+                    <span class="text-4xl sm:text-5xl font-black block">24 SAAT</span>
+                    <span class="text-xs font-bold uppercase tracking-widest text-white/90 mt-2 block">Hızlı Sevkiyat & Teslimat</span>
+                </div>
+                <div class="pt-4 sm:pt-0">
+                    <span class="text-4xl sm:text-5xl font-black block">%100</span>
+                    <span class="text-xs font-bold uppercase tracking-widest text-white/90 mt-2 block">Orijinal & Onaylı Ürün</span>
+                </div>
+                <div class="pt-4 sm:pt-0">
+                    <span class="text-3xl sm:text-4xl font-black block">SOLE EDT GRUP</span>
+                    <span class="text-xs font-bold uppercase tracking-widest text-white/90 mt-2 block">Otel, Restoran & Kurumsal</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hakkımızda / Kurumsal Bölüm -->
+    <section id="kurumsal" class="py-24 bg-sole-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-14 items-center">
+                <div class="relative">
+                    <div class="border-4 border-sole-red p-3">
+                        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=900&q=80" alt="Sole EDT Depo ve Tedarik" class="w-full h-[420px] object-cover">
+                    </div>
+                    <div class="bg-sole-red text-white p-6 absolute -bottom-6 -right-4 sm:right-6 shadow-2xl">
+                        <span class="text-2xl font-black uppercase block">SOLE EDT</span>
+                        <span class="text-xs font-bold uppercase tracking-widest">Güvenilir Tedarik Ortağınız</span>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <span class="text-sole-red font-extrabold text-xs uppercase tracking-[0.25em]">HAKKIMIZDA</span>
+                    <h2 class="text-3xl sm:text-4xl font-black uppercase leading-tight">
+                        ENDÜSTRİYEL TEMİZLİKTE <span class="text-sole-red">KURUMSAL STANDART</span>
+                    </h2>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                        <strong>SOLE EDT (Ev Dışı Tüketim)</strong>, konaklama tesisleri, yeme-içme işletmeleri, fabrikalar, eğitim kurumları ve ofislerin günlük operasyonlarında ihtiyaç duyduğu tüm hijyen, kağıt, temizlik kimyasalı ve endüstriyel sarf ekipmanlarını tek çatı altında toplayan profesyonel bir tedarik markasıdır.
+                    </p>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Geniş ürün portföyümüzle işletmenizin tedarik süreçlerini sadeleştiriyor, kesintisiz sevkiyat güvencesi sunuyoruz.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-4 pt-4 border-t border-white/10">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-sole-red text-xl"></i>
+                            <span class="text-xs font-bold uppercase tracking-wider">Kurumsal Toplu Tedarik</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-sole-red text-xl"></i>
+                            <span class="text-xs font-bold uppercase tracking-wider">Düzenli Periyodik Sevkiyat</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-sole-red text-xl"></i>
+                            <span class="text-xs font-bold uppercase tracking-wider">Sağlık Bakanlığı Onaylı Ürünler</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-sole-red text-xl"></i>
+                            <span class="text-xs font-bold uppercase tracking-wider">Ücretsiz Numune & Danışmanlık</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İletişim Bölümü -->
+    <section id="iletisim" class="py-24 bg-sole-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-sole-red font-extrabold text-xs uppercase tracking-[0.25em]">BİZE ULAŞIN</span>
+                <h2 class="text-3xl sm:text-5xl font-black uppercase text-sole-dark mt-2">İLETİŞİM & TEKLİF HATTI</h2>
+                <div class="w-20 h-1.5 bg-sole-red mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <div class="space-y-5">
+                    <a href="https://wa.me/905305767007" target="_blank" class="block bg-white p-6 border-l-4 border-sole-red shadow-sm hover:shadow-md transition-all">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-sole-dark text-white flex items-center justify-center text-xl">
+                                <i class="fa-brands fa-whatsapp text-emerald-400"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-extrabold uppercase text-gray-400 block">WhatsApp Sipariş & Bilgi</span>
+                                <span class="text-base font-black text-sole-dark">+90 530 576 70 07</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="https://www.instagram.com/sole.edt?dmpr=MTJjdWQyaXVhMWk3OQ==" target="_blank" class="block bg-white p-6 border-l-4 border-sole-dark hover:border-sole-red shadow-sm hover:shadow-md transition-all">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-sole-dark text-white flex items-center justify-center text-xl">
+                                <i class="fa-brands fa-instagram text-sole-red"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-extrabold uppercase text-gray-400 block">Resmi Instagram Hesabımız</span>
+                                <span class="text-base font-black text-sole-dark">@sole.edt</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <div class="bg-white p-6 border-l-4 border-sole-dark shadow-sm">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-sole-dark text-white flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-location-dot text-sole-red"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-extrabold uppercase text-gray-400 block">Merkez & Depo</span>
+                                <p class="text-sm font-bold text-sole-dark">Alanya / Antalya — Türkiye</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2 bg-white p-8 sm:p-10 shadow-md border-t-4 border-sole-red">
+                    <h3 class="text-xl font-black uppercase text-sole-dark mb-6">Hızlı Fiyat Teklifi & Mesaj Formu</h3>
+                    <form onsubmit="sendContactForm(event)" class="space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-xs font-extrabold uppercase text-sole-dark mb-2">Ad Soyad / İşletme Adı *</label>
+                                <input type="text" id="contact-name" required placeholder="Örn: Mehmet Kaya - Kaya Otel" class="w-full px-4 py-3.5 bg-sole-light border border-gray-200 text-sm font-medium focus:outline-none focus:border-sole-red">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-extrabold uppercase text-sole-dark mb-2">Telefon Numaranız *</label>
+                                <input type="tel" id="contact-phone" required placeholder="05XX XXX XX XX" class="w-full px-4 py-3.5 bg-sole-light border border-gray-200 text-sm font-medium focus:outline-none focus:border-sole-red">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-extrabold uppercase text-sole-dark mb-2">Talep Ettiğiniz Ürünler / Mesajınız *</label>
+                            <textarea id="contact-msg" rows="4" required placeholder="Bilgi ve teklif almak istediğiniz ürünleri yazabilirsiniz..." class="w-full px-4 py-3.5 bg-sole-light border border-gray-200 text-sm font-medium focus:outline-none focus:border-sole-red"></textarea>
+                        </div>
+                        <button type="submit" class="bg-sole-red hover:bg-sole-darkred text-white font-extrabold px-8 py-4 text-xs uppercase tracking-widest transition-all flex items-center gap-3 shadow-lg">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>WhatsApp Üzerinden Gönder</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kurumsal Footer -->
+    <footer class="bg-sole-dark text-white border-t-4 border-sole-red">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-4">
+                    <div class="bg-sole-red px-4 py-2">
+                        <svg width="115" height="44" viewBox="0 0 260 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M122 8C105 14 103 26 127 29C148 32 154 40 145 51C150 40 143 34 122 31C97 28 99 13 122 8Z" fill="white"/>
+                            <path d="M127 12C112 17 111 24 131 27C151 29 156 38 147 49C153 39 147 32 128 29C106 27 107 17 127 12Z" fill="white" opacity="0.95"/>
+                            <g stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M76 55H52C47.5 55 44 58 44 62C44 66 47.5 68.5 52 68.5H68C72.5 68.5 76 71 76 75.5C76 80 72.5 83 68 83H44"/>
+                                <rect x="88" y="55" width="34" height="28" rx="9"/>
+                                <path d="M134 55V75C134 79.5 137.5 83 142 83H164"/>
+                                <path d="M206 55H182C177.5 55 174 58.5 174 63V75C174 79.5 177.5 83 182 83H206"/>
+                                <path d="M174 68.5H202"/>
+                            </g>
+                            <g stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M173 96H184C184 93 181.5 91 178.5 91C175 91 173 93.5 173 96.5C173 99.5 175 102 178.5 102H183"/>
+                                <path d="M198 87V102"/>
+                                <path d="M198 93H192.5C190 93 188.5 95 188.5 97.5C188.5 100 190 102 192.5 102H198"/>
+                                <path d="M205 88V99.5C205 101 206 102 207.5 102H210"/>
+                                <path d="M202.5 92.5H209.5"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <p class="text-xs text-gray-400 max-w-xs">
+                        Endüstriyel Temizlik Kimyasalları, Kağıt Grupları ve Ev Dışı Tüketim (EDT) Tedarik Çözümleri.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-6 text-xs font-bold uppercase tracking-wider text-gray-300">
+                    <a href="#anasayfa" class="hover:text-sole-red transition-colors">Ana Sayfa</a>
+                    <a href="#faaliyetler" class="hover:text-sole-red transition-colors">Faaliyetler</a>
+                    <a href="#katalog" class="hover:text-sole-red transition-colors">Katalog</a>
+                    <a href="#kurumsal" class="hover:text-sole-red transition-colors">Hakkımızda</a>
+                    <a href="#iletisim" class="hover:text-sole-red transition-colors">İletişim</a>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500 gap-4">
+                <p>© 2026 SOLE EDT Grup. Tüm Hakları Saklıdır.</p>
+                <div class="flex items-center gap-4">
+                    <a href="https://www.instagram.com/sole.edt?dmpr=MTJjdWQyaXVhMWk3OQ==" target="_blank" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-instagram text-base"></i></a>
+                    <a href="https://wa.me/905305767007" target="_blank" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-whatsapp text-base"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sağ Alt Köşede Sabit WhatsApp & Instagram Butonları -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
+        <a href="https://www.instagram.com/sole.edt?dmpr=MTJjdWQyaXVhMWk3OQ==" target="_blank" title="Instagram Sayfamız" class="w-12 h-12 rounded-full bg-gradient-to-tr from-amber-500 via-pink-600 to-purple-600 text-white shadow-xl flex items-center justify-center hover:scale-110 transition-transform">
+            <i class="fa-brands fa-instagram text-xl"></i>
+        </a>
+        <a href="https://wa.me/905305767007" target="_blank" title="WhatsApp ile İletişime Geç" class="w-12 h-12 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white shadow-xl flex items-center justify-center hover:scale-110 transition-transform">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+    </div>
+
+    <!-- Ürün Detay Penceresi (Modal) -->
+    <div id="product-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+        <div onclick="closeProductModal()" class="absolute inset-0 bg-black/80 backdrop-blur-xs"></div>
+        <div class="relative bg-white w-full max-w-2xl shadow-2xl border-t-4 border-sole-red overflow-hidden z-10">
+            <button onclick="closeProductModal()" class="absolute top-3 right-3 z-20 w-9 h-9 bg-sole-dark hover:bg-sole-red text-white flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark text-base"></i>
+            </button>
+            <div class="grid md:grid-cols-2">
+                <div class="h-64 md:h-auto bg-sole-dark relative">
+                    <img id="modal-img" src="" alt="" class="w-full h-full object-cover">
+                    <span id="modal-cat" class="absolute top-3 left-3 bg-sole-red text-white text-[10px] font-black uppercase px-2.5 py-1 tracking-wider"></span>
+                </div>
+                <div class="p-6 sm:p-8 flex flex-col justify-between space-y-5">
+                    <div>
+                        <span id="modal-sub" class="text-[11px] font-black text-sole-red uppercase block"></span>
+                        <h3 id="modal-title" class="text-xl font-black text-sole-dark mt-1 leading-snug"></h3>
+                        
+                        <div id="modal-specs-box" class="mt-4 bg-sole-light p-3.5 border-l-4 border-sole-dark space-y-2 text-xs">
+                            <!-- Dinamik özellikler veya ürün kodu -->
+                        </div>
+
+                        <p id="modal-desc" class="text-xs text-gray-600 mt-4 leading-relaxed"></p>
+                    </div>
+
+                    <div class="pt-2">
+                        <a id="modal-wp-btn" href="#" target="_blank" class="w-full bg-sole-red hover:bg-sole-darkred text-white font-extrabold py-3.5 text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp ile Bilgi & Fiyat Al
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Veri ve Etkileşim Katmanı -->
+    <script>
+        // Kağıt Grubu Görselleri
+        const IMG_DISP_HAVLU_1    = "https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=700&q=80";
+        const IMG_DISP_HAVLU_2    = "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=700&q=80";
+        const IMG_FOTOSELLI_HAVLU = "https://images.unsplash.com/photo-1584556812952-905ffd0c611a?auto=format&fit=crop&w=700&q=80";
+        const IMG_DISP_PECETE     = "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=80";
+        const IMG_LUX_PECETE      = "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=700&q=80";
+        const IMG_MASA_PECETE     = "https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?auto=format&fit=crop&w=700&q=80";
+        const IMG_ICTEN_HAVLU     = "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=700&q=80";
+        const IMG_JUMBO_WC        = "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=700&q=80";
+        const IMG_ICTEN_WC        = "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=700&q=80";
+        const IMG_MUAYENE_ORTU    = "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=700&q=80";
+        const IMG_EV_TIPI_WC      = "https://images.unsplash.com/photo-1584556812952-905ffd0c611a?auto=format&fit=crop&w=700&q=80";
+        const IMG_EV_TIPI_HAVLU   = "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=80";
+        const IMG_KLOZET_ORTU     = "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=700&q=80";
+
+        // Sarf Malzemeler Görselleri (Her alt gruba özel)
+        const IMG_SARF_SET        = "https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=700&q=80";
+        const IMG_SARF_ARABA      = "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=700&q=80";
+        const IMG_SARF_CAM_YER    = "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=700&q=80";
+        const IMG_SARF_SAP        = "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=700&q=80";
+        const IMG_SARF_MOP        = "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=700&q=80";
+        const IMG_SARF_KOVA       = "https://images.unsplash.com/photo-1605600659908-0ef719419d41?auto=format&fit=crop&w=700&q=80";
+        const IMG_SARF_KONTEYNER  = "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=700&q=80";
+        const IMG_SARF_KROM       = "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=700&q=80";
+        const IMG_SARF_BEZ_FIRCA  = "https://images.unsplash.com/photo-1528740561666-dc2479dc08ab?auto=format&fit=crop&w=700&q=80";
+        const IMG_SARF_APARAT     = "https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=700&q=80";
+        const IMG_SARF_ELDIVEN    = "https://images.unsplash.com/photo-1584305574647-0cc949a2bb9f?auto=format&fit=crop&w=700&q=80";
+
+        const products = [
+            // =========================================================
+            // 1. PEÇETE & KAĞIT GRUBU
+            // =========================================================
+            { id: 101, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Dispenser Havlu Grubu", name: "REFERENCE - MEDIUM EXTRA DISPENSER HAVLU", ebat: "23x21 cm", paket: "200 Yaprak", koli: "12 Paket", desc: "Yüksek emici, ekstra dayanıklı Reference serisi medium dispenser kağıt havlu.", image: IMG_DISP_HAVLU_1 },
+            { id: 102, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Dispenser Havlu Grubu", name: "REFERENCE - MEDIUM DISPENSER HAVLU", ebat: "23x21 cm", paket: "200 Yaprak", koli: "12 Paket", desc: "Standart dispenser aparatlarına tam uyumlu profesyonel Z-katlama havlu.", image: IMG_DISP_HAVLU_2 },
+            { id: 103, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Dispenser Havlu Grubu", name: "REFERENCE - SMALL DISPENSER HAVLU", ebat: "20x21 cm", paket: "200 Yaprak", koli: "12 Paket", desc: "Kompakt dispenserler için 20x21 cm ebatında pratik kağıt havlu.", image: IMG_DISP_HAVLU_1 },
+            { id: 104, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Dispenser Havlu Grubu", name: "REFERENCE - CUSTOM DISPENSER HAVLU", ebat: "20x21 cm", paket: "180 Yaprak", koli: "12 Paket", desc: "Kurumsal işletmeler için optimize edilmiş 180 yapraklı dispenser havlu.", image: IMG_DISP_HAVLU_2 },
+            { id: 105, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Dispenser Havlu Grubu", name: "REFERENCE - SPECIAL DISPENSER HAVLU", ebat: "20x21 cm", paket: "150 Yaprak", koli: "12 Paket", desc: "Özel dokulu 150 yapraklı ekonomik dispenser havlu serisi.", image: IMG_DISP_HAVLU_1 },
+            { id: 106, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Dispenser Havlu Grubu", name: "SPECT DISPENSER HAVLU", ebat: "20x21 cm", paket: "120 Yaprak", koli: "12 Paket", desc: "Spect serisi 120 yapraklı endüstriyel dispenser kağıt havlu.", image: IMG_DISP_HAVLU_2 },
+            { id: 107, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Dispenser Havlu Grubu", name: "MIXED DISPENSER HAVLU", ebat: "20x21 cm", paket: "100 Yaprak", koli: "12 Paket", desc: "Ekonomik tüketim noktaları için 100 yapraklı dispenser havlu.", image: IMG_DISP_HAVLU_1 },
+
+            { id: 201, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Fotoselli Havlu Grubu", name: "DIFFERENCE FOTOSELLİ HAVLU (2.5 KG)", ebat: "20,5 cm", paket: "2,5 KG", koli: "6 Rulo", desc: "Sensörlü ve otomatik fotoselli havlu makineleri için Difference serisi.", image: IMG_FOTOSELLI_HAVLU },
+            { id: 202, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Fotoselli Havlu Grubu", name: "KNOX FOTOSELLİ HAVLU (3 KG)", ebat: "20,5 cm", paket: "3 KG", koli: "6 Rulo", desc: "Knox serisi 3 kg ağırlığında yüksek metrajlı fotoselli rulo havlu.", image: IMG_FOTOSELLI_HAVLU },
+            { id: 203, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Fotoselli Havlu Grubu", name: "SPECT FOTOSELLİ HAVLU (3.5 KG)", ebat: "20,5 cm", paket: "3,5 KG", koli: "6 Rulo", desc: "Spect serisi 3,5 kg dayanıklı sensörlü dispenser rulo havlu.", image: IMG_FOTOSELLI_HAVLU },
+            { id: 204, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Fotoselli Havlu Grubu", name: "REFERENCE FOTOSELLİ HAVLU (4 KG)", ebat: "20,5 cm", paket: "4 KG", koli: "6 Rulo", desc: "Yoğun kullanım alanları için Reference 4 kg fotoselli havlu.", image: IMG_FOTOSELLI_HAVLU },
+            { id: 205, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Fotoselli Havlu Grubu", name: "REFERENCE FOTOSELLİ HAVLU (5 KG)", ebat: "20,5 cm", paket: "5 KG", koli: "6 Rulo", desc: "Otel ve AVM lavaboları için 5 kg uzun metrajlı fotoselli havlu.", image: IMG_FOTOSELLI_HAVLU },
+            { id: 206, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Fotoselli Havlu Grubu", name: "REFERENCE FOTOSELLİ HAVLU (6 KG - 20.5 CM)", ebat: "20,5 cm", paket: "6 KG", koli: "6 Rulo", desc: "Maksimum rulo değişim süresi sunan 6 kg Reference fotoselli havlu.", image: IMG_FOTOSELLI_HAVLU },
+            { id: 207, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Fotoselli Havlu Grubu", name: "REFERENCE FOTOSELLİ HAVLU (6 KG - 22 CM)", ebat: "22 cm", paket: "6 KG", koli: "6 Rulo", desc: "22 cm geniş ağızlı fotoselli dispenserler için 6 kg ağır hizmet rulo.", image: IMG_FOTOSELLI_HAVLU },
+            { id: 208, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Fotoselli Havlu Grubu", name: "REFERENCE FOTOSELLİ HAVLU (7 KG - 25 CM)", ebat: "25 cm", paket: "7 KG", koli: "6 Rulo", desc: "25 cm geniş endüstriyel dispenserler için 7 kg ekstra uzun metraj rulo.", image: IMG_FOTOSELLI_HAVLU },
+
+            { id: 301, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Dispenser Peçete Grubu", name: "REFERENCE DISPENSER PEÇETE", ebat: "17x21 cm", paket: "200 Yaprak", koli: "18 Paket", desc: "Masa üstü peçete dispenserleri için Reference serisi 200 yapraklı peçete.", image: IMG_DISP_PECETE },
+            { id: 302, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Dispenser Peçete Grubu", name: "REFERENCE MEDIUM DISPENSER PEÇETE", ebat: "17x21 cm", paket: "250 Yaprak", koli: "18 Paket", desc: "250 yapraklı yüksek kapasiteli Reference Medium dispenser peçete.", image: IMG_DISP_PECETE },
+            { id: 303, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Dispenser Peçete Grubu", name: "REFERENCE LARGE DISPENSER PEÇETE", ebat: "24x21 cm", paket: "250 Yaprak", koli: "18 Paket", desc: "Geniş 24x21 cm ebatında restoran ve kafe servis peçetesi.", image: IMG_DISP_PECETE },
+            { id: 304, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Dispenser Peçete Grubu", name: "SPECT DISPENSER PEÇETE", ebat: "17x21 cm", paket: "150 Yaprak", koli: "18 Paket", desc: "Spect serisi 150 yapraklı dispenser masa peçetesi.", image: IMG_DISP_PECETE },
+            { id: 305, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Dispenser Peçete Grubu", name: "MIXED DISPENSER PEÇETE", ebat: "17x21 cm", paket: "120 Yaprak", koli: "18 Paket", desc: "Mixed serisi 120 yapraklı ekonomik dispenser peçete.", image: IMG_DISP_PECETE },
+            { id: 306, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Dispenser Peçete Grubu", name: "DIFFERENCE DISPENSER PEÇETE", ebat: "17x21 cm", paket: "100 Yaprak", koli: "18 Paket", desc: "Difference serisi 100 yapraklı dispenser peçete.", image: IMG_DISP_PECETE },
+
+            { id: 401, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Çift Katlı Lüx Peçete Grubu", name: "REFERENCE ÇİFT KATLI KARE PEÇETE", ebat: "33x33 cm", paket: "100 Adet", koli: "12 Paket", desc: "Özel davet ve restoran sunumları için 33x33 cm çift katlı lüks kare peçete.", image: IMG_LUX_PECETE },
+            { id: 402, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Çift Katlı Lüx Peçete Grubu", name: "REFERENCE ÇİFT KATLI GARSON KATLAMALI PEÇETE", ebat: "33x33 cm", paket: "50 Adet", koli: "24 Paket", desc: "Servis hazırlığını hızlandıran 1/8 garson katlamalı çift katlı lüks peçete.", image: IMG_LUX_PECETE },
+
+            { id: 501, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Reference Peçete Grubu", name: "REFERENCE PEÇETE (30x30)", ebat: "30x30 cm", paket: "100 Adet", koli: "24 Paket", desc: "Günlük yemek servisleri için 30x30 cm ebatında yumuşak beyaz peçete.", image: IMG_MASA_PECETE },
+            { id: 502, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Reference Peçete Grubu", name: "REFERENCE EKONOMİK PEÇETE (25x25)", ebat: "25x25 cm", paket: "100 Adet", koli: "32 Paket", desc: "Fast-food, kafe ve paket servisler için 25x25 cm ekonomik peçete.", image: IMG_MASA_PECETE },
+
+            { id: 601, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "İçten Çekmeli Havlu Grubu", name: "REFERENCE İÇTEN ÇEKME HAVLU (4 KG)", ebat: "21 cm", paket: "4 KG", koli: "6 Rulo", desc: "Kovadan veya içten çekmeli dispenserlerden kolay kopan 4 kg havlu.", image: IMG_ICTEN_HAVLU },
+            { id: 602, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "İçten Çekmeli Havlu Grubu", name: "SPECT İÇTEN ÇEKME HAVLU (3.5 KG)", ebat: "21 cm", paket: "3,5 KG", koli: "6 Rulo", desc: "Spect serisi 3,5 kg yüksek emiş gücüne sahip içten çekmeli rulo havlu.", image: IMG_ICTEN_HAVLU },
+            { id: 603, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "İçten Çekmeli Havlu Grubu", name: "KNOX İÇTEN ÇEKME HAVLU (3 KG)", ebat: "21 cm", paket: "3,0 KG", koli: "6 Rulo", desc: "Knox serisi 3 kg endüstriyel içten çekmeli kağıt havlu.", image: IMG_ICTEN_HAVLU },
+            { id: 604, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "İçten Çekmeli Havlu Grubu", name: "DIFFERENCE İÇTEN ÇEKMELİ HAVLU (2.5 KG)", ebat: "21 cm", paket: "2,5 KG", koli: "6 Rulo", desc: "Difference serisi 2,5 kg ekonomik içten çekmeli havlu.", image: IMG_ICTEN_HAVLU },
+
+            { id: 701, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Jumbo Tuvalet Kağıdı Grubu", name: "REFERENCE JUMBO TUVALET KAĞIDI (4 KG)", ebat: "10 cm", paket: "4 KG", koli: "12 Rulo", desc: "Yoğun trafikli işletmeler için 4 kg uzun metrajlı jumbo tuvalet kağıdı.", image: IMG_JUMBO_WC },
+            { id: 702, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Jumbo Tuvalet Kağıdı Grubu", name: "SPECT JUMBO TUVALET KAĞIDI (3.5 KG)", ebat: "10 cm", paket: "3,5 KG", koli: "12 Rulo", desc: "Spect serisi 3,5 kg çift katlı endüstriyel jumbo WC kağıdı.", image: IMG_JUMBO_WC },
+            { id: 703, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Jumbo Tuvalet Kağıdı Grubu", name: "KNOX JUMBO TUVALET KAĞIDI (3 KG)", ebat: "10 cm", paket: "3 KG", koli: "12 Rulo", desc: "Knox serisi 3 kg standart jumbo dispenser tuvalet kağıdı.", image: IMG_JUMBO_WC },
+            { id: 704, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Jumbo Tuvalet Kağıdı Grubu", name: "DIFFERENCE JUMBO TUVALET KAĞIDI (2.5 KG)", ebat: "10 cm", paket: "2,5 KG", koli: "12 Rulo", desc: "Difference serisi 2,5 kg ekonomik jumbo tuvalet kağıdı.", image: IMG_JUMBO_WC },
+
+            { id: 801, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "İçten Çekmeli Tuvalet Kağıdı Grubu", name: "REFERENCE SIMPLE-WC (5.2 KG - 13.4 CM)", ebat: "13,4 cm", paket: "5,2 KG", koli: "6 Rulo", desc: "Büyük boy içten çekmeli WC dispenserleri için 5,2 kg Reference rulo.", image: IMG_ICTEN_WC },
+            { id: 802, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "İçten Çekmeli Tuvalet Kağıdı Grubu", name: "REFERENCE MINI-SIMPLE-WC (5.2 KG - 11.5 CM)", ebat: "11,5 cm", paket: "5,2 KG", koli: "12 Rulo", desc: "Mini içten çekmeli WC aparatları için 11,5 cm eninde 12'li koli.", image: IMG_ICTEN_WC },
+            { id: 803, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "İçten Çekmeli Tuvalet Kağıdı Grubu", name: "REFERENCE ECO-SIMPLE-WC (4 KG - 13.4 CM)", ebat: "13,4 cm", paket: "4 KG", koli: "6 Rulo", desc: "Ekonomik tüketim sağlayan 4 kg içten çekmeli tuvalet kağıdı.", image: IMG_ICTEN_WC },
+            { id: 804, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "İçten Çekmeli Tuvalet Kağıdı Grubu", name: "REFERENCE MINI-ECO-SIMPLE-WC (4 KG - 11.5 CM)", ebat: "11,5 cm", paket: "4 KG", koli: "12 Rulo", desc: "Mini boy içten çekmeli dispenserlere uygun 4 kg ekonomik seri.", image: IMG_ICTEN_WC },
+
+            { id: 901, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Muayene Masa Örtüsü Grubu", name: "REFERENCE MUAYENE MASA ÖRTÜSÜ (17 GR - 12 MT)", ebat: "50 cm", paket: "12 MT", koli: "12 Rulo", desc: "Klinik, poliklinik ve güzellik merkezleri için perforeli hijyenik muayene örtüsü.", image: IMG_MUAYENE_ORTU },
+            { id: 902, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Muayene Masa Örtüsü Grubu", name: "REFERENCE MUAYENE MASA ÖRTÜSÜ (23 GR - 50 MT)", ebat: "50 cm", paket: "50 MT", koli: "6 Rulo", desc: "23 gram kalın dokulu, yırtılmaya dirençli 50 metre muayene masası örtüsü.", image: IMG_MUAYENE_ORTU },
+            { id: 903, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Muayene Masa Örtüsü Grubu", name: "REFERENCE MUAYENE MASA ÖRTÜSÜ (17 GR - 40 MT)", ebat: "50 cm", paket: "40 MT", koli: "6 Rulo", desc: "40 metre uzunluğunda pratik ve hijyenik rulo muayene örtüsü.", image: IMG_MUAYENE_ORTU },
+
+            { id: 1001, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Ev Tipi Tuvalet Kağıdı & Rulo Havlu", name: "REFERENCE TUVALET KAĞIDI 150 YAPRAK (72'Lİ)", ebat: "10x11 cm", paket: "18 MT", koli: "24x3 (72 Rulo)", desc: "Otel odaları ve kurumsal lavabolar için 72 ruloluk ekonomik paket.", image: IMG_EV_TIPI_WC },
+            { id: 1002, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Ev Tipi Tuvalet Kağıdı & Rulo Havlu", name: "REFERENCE TUVALET KAĞIDI 150 YAPRAK (48'Lİ)", ebat: "10x11 cm", paket: "18 MT", koli: "12x4 (48 Rulo)", desc: "150 yapraklı, yumuşak dokulu 48'li paket tuvalet kağıdı.", image: IMG_EV_TIPI_WC },
+            { id: 1003, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Ev Tipi Tuvalet Kağıdı & Rulo Havlu", name: "REFERENCE TUVALET KAĞIDI 130 YAPRAK (96'LI)", ebat: "10x11 cm", paket: "14,3 MT", koli: "32x3 (96 Rulo)", desc: "Yüksek adetli işletmeler için 96 ruloluk dev koli tuvalet kağıdı.", image: IMG_EV_TIPI_WC },
+            { id: 1004, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Ev Tipi Tuvalet Kağıdı & Rulo Havlu", name: "REFERENCE RULO HAVLU 90 YAPRAK (24'LÜ)", ebat: "22,5x12 cm", paket: "10,80 MT", koli: "6x4 (24 Rulo)", desc: "Mutfak ve ofis kullanımları için yüksek emici 24'lü kağıt rulo havlu.", image: IMG_EV_TIPI_HAVLU },
+
+            { id: 1101, category: "kagit", categoryName: "Peçete & Kağıt", subGroup: "Klozet Kapak Örtüsü", name: "KLOZET KAPAK ÖRTÜSÜ (250 ADET)", ebat: "Standart", paket: "250 Adet", koli: "20'li Paket", desc: "Ortak kullanım tuvaletlerinde tam hijyen sağlayan suda eriyebilir klozet kapak örtüsü.", image: IMG_KLOZET_ORTU },
+
+            // =========================================================
+            // 2. SARF MALZEMELER (PDF KATALOĞUNDAN - FİYAT VE ADET YOK)
+            // =========================================================
+            { id: 5001, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "TEMSET01", name: "TEMİZLİK SETİ ÇİFT KOVALI PLASTİK LÜX", desc: "Endüstriyel zemin temizliği için çift kovalı, presli lüks plastik temizlik arabası.", image: IMG_SARF_SET },
+            { id: 5002, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "TEMSET02", name: "TEMİZLİK SETİ TEK KOVALI PLASTİK LÜX", desc: "Kompakt alanlar için tekerlekli, presli tek kovalı lüks plastik temizlik seti.", image: IMG_SARF_SET },
+            { id: 5003, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "TEMSET03", name: "TEMİZLİK SETİ ÇİFT KOVALI KROMAJLI LÜX", desc: "Paslanmaz kromaj gövdeli, ağır hizmet tipi çift kovalı profesyonel temizlik seti.", image: IMG_SARF_SET },
+            { id: 5004, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "TEMSET04", name: "TEMİZLİK SETİ TEK KOVALI KROMAJLI LÜX", desc: "Kromaj gövdeli dayanıklı tek kovalı profesyonel temizlik ekipmanı.", image: IMG_SARF_SET },
+            { id: 5005, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "TEMSET05", name: "TEMİZLİK SETİ ÇİFT KOVALI KROMAJLI LÜX ÇELİK PRESLİ", desc: "Yoğun kullanıma uygun çelik pres mekanizmalı kromajlı çift kovalı set.", image: IMG_SARF_SET },
+            { id: 5006, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "TEMSET06", name: "TEMİZLİK SETİ TEK KOVALI PLASTİK LÜX - SİENA", desc: "Ergonomik tasarımlı Siena serisi tek kovalı lüks temizlik seti.", image: IMG_SARF_SET },
+            { id: 5007, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "TEMSET07", name: "TWİSTER DÖNERLİ SET 12 LT SİYAH", desc: "Döner mekanizmalı 12 litre kapasiteli pratik temizlik kovası seti.", image: IMG_SARF_SET },
+            { id: 5008, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "TEMSET08", name: "TWİSTER DÖNERLİ SET 14 LT LÜKS", desc: "Geniş hacimli 14 litre döner başlık sıkmalı lüks temizlik seti.", image: IMG_SARF_SET },
+            { id: 5009, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "TEMSET09", name: "TWİSTER SAPLI YEDEK TAKIM", desc: "Twister dönerli kovalarla uyumlu yedek sap ve başlık takımı.", image: IMG_SARF_SET },
+            { id: 5010, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "TEMSET10", name: "TABLET MOP MAXİ", desc: "Kendinden sıkmalı bölmeli tablet mop temizlik seti.", image: IMG_SARF_SET },
+            { id: 5011, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "TEMSET12", name: "KELEBEK MOP METAL SAP 40 CM", desc: "Metal saplı 40 cm genişliğinde süngerli kelebek sıkmalı mop.", image: IMG_SARF_SET },
+            { id: 5012, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "TEMSET13", name: "CAMCI KOVASI", desc: "Cam peluşu ve çeksil aparatlarının sığabileceği geniş dikdörtgen camcı kovası.", image: IMG_SARF_SET },
+            { id: 5013, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "TEMSET14", name: "FORMÜLATÖR SEPETİ", desc: "Temizlik kimyasalları ve bezlerin taşınması için bölmeli taşıma sepeti.", image: IMG_SARF_SET },
+            { id: 5014, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "PRES01", name: "TEMİZLİK SETİ YEDEK LUX PRES", desc: "Endüstriyel temizlik arabaları için yedek plastik sıkma presi.", image: IMG_SARF_SET },
+            { id: 5015, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "PRES02", name: "TEMİZLİK SETİ YEDEK ÇELİK PRES", desc: "Ağır hizmet temizlik arabaları için paslanmaz çelik sıkma presi.", image: IMG_SARF_SET },
+            { id: 5016, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Temizlik Setleri", code: "KOV01", name: "TEMİZLİK SETİ KOVASI YEDEK EKSTRA (MAVİ - KIRMIZI)", desc: "Temiz ve kirli su ayrımı için mavi ve kırmızı yedek set kovası.", image: IMG_SARF_SET },
+
+            { id: 5101, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Kat & Çöp Arabaları", code: "KOV02", name: "KAT HİZMET ARABASI KOVASI YEDEK (4 RENK)", desc: "Otel kat hizmet arabaları için 4 farklı renkte yedek temizlik kovası.", image: IMG_SARF_ARABA },
+            { id: 5102, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Kat & Çöp Arabaları", code: "ARABA01", name: "KAT HİZMET ARABASI KROM", desc: "Konaklama tesisleri için çok raflı ve çamaşır torbalı krom kat hizmet arabası.", image: IMG_SARF_ARABA },
+            { id: 5103, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Kat & Çöp Arabaları", code: "ARABA02", name: "KAT HİZMET ARABASI BRANDASI YEDEK", desc: "Kat hizmet arabaları için dayanıklı yedek branda çuval.", image: IMG_SARF_ARABA },
+            { id: 5104, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Kat & Çöp Arabaları", code: "ARABA03", name: "ÇÖP TOPLAMA ARABASI X BRANDALI KROM", desc: "Katlanabilir X gövdeli, tekerlekli ve brandalı krom çöp toplama arabası.", image: IMG_SARF_ARABA },
+            { id: 5105, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Kat & Çöp Arabaları", code: "ARABA04", name: "ÇÖP TOPLAMA ARABASI X 2'Lİ BRANDALI KROM", desc: "Çift bölmeli ayrıştırmaya uygun krom gövdeli çöp toplama arabası.", image: IMG_SARF_ARABA },
+
+            { id: 5201, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Yer & Cam Temizleme Ekipmanları", code: "ÇEKYER04-06", name: "YER ÇEKSİL METAL EKSTRA (45 CM / 55 CM / 75 CM)", desc: "Galvaniz metal gövdeli, çift lastikli ağır hizmet yer çekpas çeşitleri.", image: IMG_SARF_CAM_YER },
+            { id: 5202, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Yer & Cam Temizleme Ekipmanları", code: "ÇEKYER07-09", name: "YER ÇEKSİL PLASTİK EKSTRA (45 CM / 55 CM / 75 CM)", desc: "Hafif ve esnek gövdeli plastik yer çeksil modelleri.", image: IMG_SARF_CAM_YER },
+            { id: 5203, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Yer & Cam Temizleme Ekipmanları", code: "KAZYER01-03", name: "YER KAZIMA APARATI (METAL / PLASTİK / YEDEK JİLET)", desc: "Zeminlerdeki inatçı kalıntıları temizlemek için yer kazıma aparatı ve jiletleri.", image: IMG_SARF_CAM_YER },
+            { id: 5204, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Yer & Cam Temizleme Ekipmanları", code: "CAMÇEK01-03", name: "CAM ÇEKSİL PASLANMAZ METAL (25 CM / 35 CM / 45 CM)", desc: "Profesyonel cam temizliği için paslanmaz çelik cam çeksil serisi.", image: IMG_SARF_CAM_YER },
+            { id: 5205, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Yer & Cam Temizleme Ekipmanları", code: "CAMÇEK04-08", name: "CAM ÇEKSİL PLASTİK, SÜNGERLİ, TUTUCU & 105 CM LASTİK", desc: "Plastik gövdeli cam çeksiller, tutucular ve yedek silikon lastik.", image: IMG_SARF_CAM_YER },
+            { id: 5206, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Yer & Cam Temizleme Ekipmanları", code: "CAMPEL01-06", name: "CAM PELUŞ APARATI VE YEDEK PELUŞLAR (35 CM / 45 CM)", desc: "Yüksek su tutuşuna sahip mikrofiber cam peluş aparatı ve yedekleri.", image: IMG_SARF_CAM_YER },
+            { id: 5207, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Yer & Cam Temizleme Ekipmanları", code: "CAMKAZ01-03", name: "CAM KAZIMA APARATI (METAL / PLASTİK / CAM JİLETİ)", desc: "Cam yüzeylere zarar vermeden etiket ve boya kazıyan profesyonel aparatlar.", image: IMG_SARF_CAM_YER },
+
+            { id: 5301, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Teleskopik & Normal Sap Grubu", code: "TELES01-05", name: "ALÜMİNYUM TELESKOP UZATMA SIRIĞI (3 MT / 4.5 MT / 6 MT / 9 MT / 11 MT)", desc: "Yüksek cephe ve tavan temizliği için kademeli alüminyum teleskopik sırıklar.", image: IMG_SARF_SAP },
+            { id: 5302, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Teleskopik & Normal Sap Grubu", code: "SAP01-04", name: "ALÜMİNYUM MOP VE FIRÇA SAPI (1.30 CM / 1.40 CM DELİKLİ & VİDALI)", desc: "Hafif ve paslanmaz eloksallı alüminyum temizlik sapları.", image: IMG_SARF_SAP },
+            { id: 5303, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Teleskopik & Normal Sap Grubu", code: "SAP05-06", name: "DEMİR SAP PASOLU (120 CM / 130 CM)", desc: "Dayanıklı metal gövdeli pasolu fırça ve çekpas sapları.", image: IMG_SARF_SAP },
+            { id: 5304, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Teleskopik & Normal Sap Grubu", code: "SAP07-12", name: "GÜRGEN, ÇAM VE DELİKLİ AHŞAP SAPLAR (1.20 CM - 1.50 CM)", desc: "Ekonomik ve ekstra sağlam doğal ahşap temizlik sapı çeşitleri.", image: IMG_SARF_SAP },
+
+            { id: 5401, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Islak & Nemli Mop Grubu", code: "MOP01-05", name: "ISLAK MOP EKSTRA 350 GR, HAVLU MOP & MİCROFİBER HAVLU MOP", desc: "Yüksek su emici endüstriyel ıslak mop ve havlu mop çeşitleri.", image: IMG_SARF_MOP },
+            { id: 5402, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Islak & Nemli Mop Grubu", code: "MOP06-10", name: "EV TİPİ VİDALI MOP (COTON / MİCROFİBER), TWİSTER & TABLET MOP YEDEK", desc: "Vidalı, dönerli ve tablet moplar için yedek temizlik başlıkları.", image: IMG_SARF_MOP },
+            { id: 5403, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Islak & Nemli Mop Grubu", code: "MOP11-14", name: "NEMLİ MOP STANDART EKO (40 CM / 50 CM / 60 CM / 80 CM)", desc: "Geniş alanların hızlı kuru ve nemli paspası için standart nemli moplar.", image: IMG_SARF_MOP },
+            { id: 5404, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Islak & Nemli Mop Grubu", code: "MOP19-22", name: "NEMLİ MOP ZİNCİR DİKİŞ EKSTRA (40 / 50 / 60 / 80 CM)", desc: "Yıkamaya ve yoğun kullanıma dayanıklı zincir dikişli ekstra nemli moplar.", image: IMG_SARF_MOP },
+            { id: 5405, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Islak & Nemli Mop Grubu", code: "MOP27-30", name: "NEMLİ MOP ORLON EKSTRA (40 / 50 / 60 / 80 CM)", desc: "Statik elektriklenmeyle tozu hapseden orlon ekstra nemli moplar.", image: IMG_SARF_MOP },
+            { id: 5406, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Islak & Nemli Mop Grubu", code: "MOP31-38", name: "MİCROFİBER VE MAKARNA MOPLAR (40 / 50 / 60 / 80 CM)", desc: "İz bırakmayan mikrofiber ve yüksek kir tutuşlu makarna mop serisi.", image: IMG_SARF_MOP },
+
+            { id: 5501, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Mop Aparatları & Faraş Grubu", code: "APA01-08", name: "NEMLİ MOP APARATI TEL & PALET EXTRA (40 / 50 / 60 / 80 CM)", desc: "Katlanabilir mekanizmalı tel ve palet tipi nemli mop aparatları.", image: IMG_SARF_APARAT },
+            { id: 5502, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Mop Aparatları & Faraş Grubu", code: "APA09-13", name: "ISLAK MOP APARATI PLASTİK, DAR & GENİŞ YAYLI APARATLAR", desc: "Plastik ve metal saplı yaylı ıslak mop tutucu aparatlar.", image: IMG_SARF_APARAT },
+            { id: 5503, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Mop Aparatları & Faraş Grubu", code: "FAR01-09", name: "ENDÜSTRİYEL ÇÖPÇÜ FARAŞI, SAPLI HAZNELİ SÜPÜRGE, HAMARAT & FARAŞLAR", desc: "Rüzgar kapaklı çöpçü faraşları, saplı faraşlı süpürgeler, lastikli faraş ve maşrapa.", image: IMG_SARF_APARAT },
+            { id: 5504, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Mop Aparatları & Faraş Grubu", code: "LEVHA01", name: "KAYGAN ZEMİN UYARI LEVHASI", desc: "Çift taraflı ikaz baskılı katlanabilir sarı kaygan zemin uyarı levhası.", image: IMG_SARF_APARAT },
+
+            { id: 5601, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Temizlik & Medikal Kovalar", code: "KOV03-08", name: "SU KOVASI (10 LT / 20 LT 4 RENK) & VİLEDA KOVA + KEP SETİ", desc: "Renk kodlamalı temizlik kovaları ve sıkma kepli vileda kovaları.", image: IMG_SARF_KOVA },
+            { id: 5602, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Temizlik & Medikal Kovalar", code: "KOV09-11", name: "TIBBİ ATIK KOVASI (5 LT / 10 LT / 30 LT & PEDALLI 30 LT)", desc: "Hastane, klinik ve sağlık kuruluşları için uluslararası tıbbi atık logolu kovalar.", image: IMG_SARF_KOVA },
+
+            { id: 5701, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Çöp Kovaları & Sıfır Atık", code: "KOV12-18", name: "MASA ALTI (10 LT) VE FAVORİ KLİK ÇÖP KOVALARI (5 LT - 70 LT)", desc: "Ofis ve işletmeler için bas-aç klik kapaklı çöp kovası serisi.", image: IMG_SARF_KOVA },
+            { id: 5702, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Çöp Kovaları & Sıfır Atık", code: "KOV19-24", name: "KAPAKLI ÇÖP KOVALARI (ORTA 35 LT / BATTAL 50 LT / HERKÜL 70 LT / JUMBO 90 LT)", desc: "Kilitli kulplu, dayanıklı plastik gövdeli büyük hacimli kapaklı çöp kovaları.", image: IMG_SARF_KOVA },
+            { id: 5703, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Çöp Kovaları & Sıfır Atık", code: "KOV26-33", name: "SIFIR ATIK KOVASI 70 LT (PLASTİK, KAĞIT, CAM, METAL, ORGANİK, TEHLİKELİ, EVSEL, EKMEK)", desc: "Sıfır Atık yönetmeliğine uygun renk ve etiketli 70 litre geri dönüşüm kovaları.", image: IMG_SARF_KOVA },
+            { id: 5704, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Çöp Kovaları & Sıfır Atık", code: "KOV34-43", name: "SLİM PEDALLI (20 / 30 / 50 LT) VE YUVARLAK PEDALLI ÇÖP KOVALARI (6 - 50 LT)", desc: "El değmeden hijyenik kullanım sunan slim ve yuvarlak pedallı çöp kovaları.", image: IMG_SARF_KOVA },
+
+            { id: 5801, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Konteyner Grubu", code: "KON01-03", name: "ENDÜSTRİYEL KONTEYNER (40 LT / 65 LT / TEKERLEKLİ 85 LT)", desc: "Mutfak ve üretim alanları için yüksek mukavemetli endüstriyel konteynerler.", image: IMG_SARF_KONTEYNER },
+            { id: 5802, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Endüstriyel Konteyner Grubu", code: "KON04-11", name: "TEKERLEKLİ ÇÖP KONTEYNERLERİ (120 LT / 240 LT / 360 LT / 660 LT / 770 LT / 1.100 LT)", desc: "Dış mekan ve site kullanımlarına uygun tüm renk seçenekleriyle tekerlekli çöp konteynerleri.", image: IMG_SARF_KONTEYNER },
+
+            { id: 5901, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Krom Çöp Kovaları & Küllükler", code: "KOV44-51", name: "PEDALLI ÇÖP KOVASI KROM (3 / 5 / 8 / 12 / 16 / 20 / 30 / 40 LT)", desc: "İç kovalı, paslanmaz parlak ve satine krom pedallı çöp kovası serisi.", image: IMG_SARF_KROM },
+            { id: 5902, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Krom Çöp Kovaları & Küllükler", code: "KOV53-58", name: "DÖNER KAPAKLI ÇÖP KOVASI KROM (5 / 8 / 16 / 20 / 32 / 45 LT)", desc: "Otel lobileri ve plazalar için şık tasarımlı döner kapaklı krom çöp kovaları.", image: IMG_SARF_KROM },
+            { id: 5903, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Krom Çöp Kovaları & Küllükler", code: "KÜL01-06", name: "KOLON KÜLLÜK KROM (NO:1-4), LOBİ KÜLLÜK & ŞAMPANYA KÜLLÜK KROM", desc: "Dış mekan ve giriş alanları için çöp hazneli paslanmaz krom küllük modelleri.", image: IMG_SARF_KROM },
+            { id: 5904, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Krom Çöp Kovaları & Küllükler", code: "MUH01-02 / APA27-28", name: "MUHAFAZALI WC TAKIMI KROM & SIVI SABUN APARATI KROM (500 / 1000 ML)", desc: "Paslanmaz krom WC fırça takımları ve duvara monte krom sıvı sabun dispenserleri.", image: IMG_SARF_KROM },
+
+            { id: 6001, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Bez, Fırça & Zemin Pedleri", code: "BEZ04-14", name: "MİKROFİBER TEMİZLİK BEZLERİ, DİAMOND CAM BEZİ & GÜDERİ BEZLER (40x40 / 50x70)", desc: "Yüzey çizmeden yüksek emiş sağlayan profesyonel mikrofiber ve cam temizlik bezleri.", image: IMG_SARF_BEZ_FIRCA },
+            { id: 6002, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Bez, Fırça & Zemin Pedleri", code: "FIR01-08", name: "OTO FIRÇASI (EKSTRA / BATTAL / LONGO / GOLD) & YER FIRÇALARI (YUMUŞAK / SERT)", desc: "Araç yıkama ve endüstriyel zemin fırçalama için özel kıllı fırça çeşitleri.", image: IMG_SARF_BEZ_FIRCA },
+            { id: 6003, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Bez, Fırça & Zemin Pedleri", code: "FIR09-22", name: "BAHÇE SÜPÜRGESİ (30-60 CM), STELLA SÜPÜRGE, WC, LAVABO, TEL & KÜVET FIRÇALARI", desc: "İç ve dış mekan süpürgeleri ile hijyenik WC ve lavabo fırça grubu.", image: IMG_SARF_BEZ_FIRCA },
+            { id: 6004, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Bez, Fırça & Zemin Pedleri", code: "PED01-09", name: "ZEMİN TEMİZLEME PEDLERİ (43 CM / 51 CM BEYAZ, SİYAH, KIRMIZI, KAHVERENGİ) & CİLA TELİ", desc: "Zemin yıkama ve cilalama makinelerine uyumlu aşındırıcı ve parlatıcı pedler.", image: IMG_SARF_BEZ_FIRCA },
+
+            { id: 6101, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Islak Hacim Dispenser Ekipmanları", code: "APA16-20", name: "HAREKETLİ HAVLU MAKİNESİ, DİSPENSER HAVLU APARATI, JUMBO WC & İÇTEN ÇEKME APARATI", desc: "Fotoselli ve mekanik rulo/Z-katlama havlu ile jumbo WC dispenser aparatları.", image: IMG_SARF_APARAT },
+            { id: 6102, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Islak Hacim Dispenser Ekipmanları", code: "APA21-26", name: "CİMRİ TUVALET KAĞIDI APARATI (BÜYÜK/MİNİ), KLOZET ÖRTÜSÜ & PEÇETELİK APARATI", desc: "Kağıt tasarrufu sağlayan kilitli dispenser tuvalet kağıdı ve peçete aparatları.", image: IMG_SARF_APARAT },
+            { id: 6103, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Islak Hacim Dispenser Ekipmanları", code: "APA27-32", name: "SIVI SABUN, KÖPÜK SABUN (500 / 1000 ML) & DİRSEK TEMASLI DEZENFEKTAN APARATLARI", desc: "Duvara monte kartuşlu/hazneli sabun ve hijyenik dirsek temaslı dezenfektan dispenserleri.", image: IMG_SARF_APARAT },
+
+            { id: 6201, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Eldiven, Sünger & Koku Gidericiler", code: "ELD01-03", name: "BULAŞIK ELDİVENİ, NİTRİL ELDİVEN & CAMCI ELDİVENİ", desc: "Kimyasallara ve mekanik zorlanmalara dayanıklı koruyucu iş ve temizlik eldivenleri.", image: IMG_SARF_ELDIVEN },
+            { id: 6202, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Eldiven, Sünger & Koku Gidericiler", code: "SUN01 / SUN03 / SÜN06 / KAR05-10", name: "OLUKLU & ENDÜSTRİYEL BULAŞIK SÜNGERİ, TOP TEL 60 GR & VANTUZ POMPA", desc: "Endüstriyel mutfaklar için bulaşık süngerleri, paslanmaz ovma teli ve lavabo pompaları.", image: IMG_SARF_ELDIVEN },
+            { id: 6203, category: "sarf", categoryName: "Sarf Malzemeler", subGroup: "Eldiven, Sünger & Koku Gidericiler", code: "WC01-06", name: "PİSUVAR KOKU GİDERİCİ SÜZGEÇ (NANO), ASKILI KOKU GİDERİCİ & NAFTALİN TABLET", desc: "Ortak kullanım lavabolarında kötü kokuları önleyen kalıcı parfümlü koku gidericiler.", image: IMG_SARF_ELDIVEN },
+
+            // =========================================================
+            // 3. KİMYASAL GRUBU
+            // =========================================================
+            { id: 2001, category: "kimyasal", categoryName: "Kimyasal", subGroup: "Temizlik Kimyasalı", name: "YOĞUN KIVAMLI ENDÜSTRİYEL ÇAMAŞIR SUYU 5L", ebat: "5 Litre", paket: "1 Bidon", koli: "4 Bidon", desc: "Yüksek aktif klor formülü ile maksimum hijyen ve beyazlatma sağlayan profesyonel ürün.", image: "https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=700&q=80" },
+            { id: 2002, category: "kimyasal", categoryName: "Kimyasal", subGroup: "Temizlik Kimyasalı", name: "ULTRA ÇAMAŞIR SUYU 20 KG ENDÜSTRİYEL BİDON", ebat: "20 Kg", paket: "1 Bidon", koli: "1 Bidon", desc: "Oteller, çamaşırhaneler ve yoğun tüketimli işletmeler için ağır hizmet tipi bidon.", image: "https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=700&q=80" },
+            { id: 2003, category: "kimyasal", categoryName: "Kimyasal", subGroup: "Temizlik Kimyasalı", name: "KONSANTRE GENEL YÜZEY TEMİZLEYİCİ 5L", ebat: "5 Litre", paket: "1 Bidon", koli: "4 Bidon", desc: "Durulama gerektirmeyen, iz bırakmayan ve kalıcı ferahlık sunan zemin temizleyici.", image: "https://images.unsplash.com/photo-1528740561666-dc2479dc08ab?auto=format&fit=crop&w=700&q=80" },
+            { id: 2004, category: "kimyasal", categoryName: "Kimyasal", subGroup: "Temizlik Kimyasalı", name: "ENDÜSTRİYEL YAĞ VE KİR ÇÖZÜCÜ 5L", ebat: "5 Litre", paket: "1 Bidon", koli: "4 Bidon", desc: "Mutfak davlumbaz, ocak ve ızgaralardaki yanmış yağları zahmetsizce çözen güçlü formül.", image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=700&q=80" },
+
+            // =========================================================
+            // 4. SIVI SABUN GRUBU
+            // =========================================================
+            { id: 3001, category: "sabun", categoryName: "Sıvı Sabun", subGroup: "Kişisel Hijyen", name: "SEDEFLİ KREMLİ SIVI EL SABUNU 5L", ebat: "5 Litre", paket: "1 Bidon", koli: "4 Bidon", desc: "pH 5.5 cilt dostu, gliserin korumalı, yoğun köpüren hoş kokulu endüstriyel sıvı sabun.", image: "https://images.unsplash.com/photo-1584305574647-0cc949a2bb9f?auto=format&fit=crop&w=700&q=80" },
+            { id: 3002, category: "sabun", categoryName: "Sıvı Sabun", subGroup: "Kişisel Hijyen", name: "ANTİBAKTERİYEL KÖPÜK SABUN 5L BİDON", ebat: "5 Litre", paket: "1 Bidon", koli: "4 Bidon", desc: "Köpük dispenserlerine özel geliştirilmiş, su ve sabun tasarrufu sağlayan hijyenik seri.", image: "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=700&q=80" }
+        ];
+
+        const WHATSAPP_NUMBER = "905305767007";
+        let currentCategory = 'all';
+        let currentSubGroup = 'all';
+
+        // Hero Slider
+        const heroSlides = [
+            {
+                title: `PROFESYONEL <br><span class="text-sole-red">HİJYEN & TEDARİK</span> <br>GÜCÜNÜZ`,
+                desc: "Otel, restoran, kafe, fabrika ve kurumsal işletmeler için endüstriyel kağıt grupları, temizlik ekipmanları, sarf malzemeleri ve kimyasallarda kesintisiz tedarik."
+            },
+            {
+                title: `TOPTAN TEDARİK <br><span class="text-sole-red">KESİNTİSİZ STOK</span> <br>HIZLI SEVKİYAT`,
+                desc: "Sole EDT güvencesiyle işletmenizin tüm temizlik ve ev dışı tüketim ihtiyaçlarını tek merkezden karşılayın, siparişlerinizi doğrudan kapınıza teslim alın."
+            }
+        ];
+        let activeSlide = 0;
+
+        function setHeroSlide(index) {
+            activeSlide = index;
+            document.getElementById('hero-bg-1').style.opacity = index === 0 ? '1' : '0';
+            document.getElementById('hero-bg-2').style.opacity = index === 1 ? '1' : '0';
+            document.getElementById('hero-title').innerHTML = heroSlides[index].title;
+            document.getElementById('hero-desc').innerText = heroSlides[index].desc;
+
+            document.getElementById('dot-0').className = index === 0 ? 'w-10 h-1.5 bg-sole-red transition-all' : 'w-6 h-1.5 bg-white/40 hover:bg-white transition-all';
+            document.getElementById('dot-1').className = index === 1 ? 'w-10 h-1.5 bg-sole-red transition-all' : 'w-6 h-1.5 bg-white/40 hover:bg-white transition-all';
+        }
+
+        setInterval(() => {
+            setHeroSlide(activeSlide === 0 ? 1 : 0);
+        }, 6000);
+
+        // Ürün Kartlarını Ekrana Çizme
+        function renderProducts(list) {
+            const grid = document.getElementById('product-grid');
+            const countEl = document.getElementById('product-count');
+            grid.innerHTML = '';
+            countEl.innerText = `Toplam ${list.length} ürün listeleniyor`;
+
+            if (list.length === 0) {
+                grid.innerHTML = `<div class="col-span-full text-center py-12 text-gray-400 font-bold uppercase text-sm">Aradığınız kritere uygun ürün bulunamadı.</div>`;
+                return;
+            }
+
+            list.forEach(p => {
+                const isSarf = p.category === 'sarf';
+                const wpMsg = isSarf
+                    ? `Merhaba SOLE EDT, Sarf Malzemeler kataloğunuzdaki "${p.name}" (${p.code ? 'Kod: ' + p.code : p.subGroup}) ürünü hakkında bilgi ve teklif almak istiyorum.`
+                    : `Merhaba SOLE EDT, kataloğunuzdaki "${p.name}" (${p.ebat} - ${p.paket}) ürünü hakkında bilgi ve fiyat teklifi almak istiyorum.`;
+                const wpLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(wpMsg)}`;
+
+                const metaHtml = isSarf
+                    ? `<div class="mt-3 bg-sole-light px-2.5 py-2 border-l-2 border-sole-red flex justify-between items-center text-[10px]">
+                           <span class="font-bold text-gray-500 uppercase">Ürün Kodu</span>
+                           <span class="font-black text-sole-dark">${p.code || 'SOLE-EDT'}</span>
+                       </div>`
+                    : `<div class="mt-3 grid grid-cols-3 gap-1 bg-sole-light p-2 text-center border border-gray-100">
+                           <div>
+                               <span class="block text-[9px] text-gray-400 font-bold uppercase">Ebat</span>
+                               <span class="block text-[10px] font-black text-sole-dark">${p.ebat}</span>
+                           </div>
+                           <div class="border-x border-gray-200">
+                               <span class="block text-[9px] text-gray-400 font-bold uppercase">Paket İçi</span>
+                               <span class="block text-[10px] font-black text-sole-dark">${p.paket}</span>
+                           </div>
+                           <div>
+                               <span class="block text-[9px] text-gray-400 font-bold uppercase">Koli İçi</span>
+                               <span class="block text-[10px] font-black text-sole-red">${p.koli}</span>
+                           </div>
+                       </div>`;
+
+                grid.innerHTML += `
+                    <div class="bg-white border border-gray-200 hover:border-sole-red shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between card-zoom">
+                        <div onclick="openProductModal(${p.id})" class="cursor-pointer">
+                            <div class="relative h-44 bg-sole-dark overflow-hidden">
+                                <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover zoom-target">
+                                <span class="absolute top-2.5 left-2.5 bg-sole-red text-white text-[9px] font-black uppercase px-2 py-0.5 tracking-wider">
+                                    ${p.subGroup}
+                                </span>
+                            </div>
+                            <div class="p-4">
+                                <h3 class="font-extrabold text-sole-dark text-xs sm:text-sm leading-snug hover:text-sole-red transition-colors">${p.name}</h3>
+                                ${metaHtml}
+                            </div>
+                        </div>
+
+                        <div class="px-4 pb-4 pt-2 border-t border-gray-100 flex gap-2">
+                            <button onclick="openProductModal(${p.id})" class="w-1/3 bg-sole-light hover:bg-gray-200 text-sole-dark font-extrabold py-2 text-[10px] uppercase tracking-wider transition-colors">
+                                Detay
+                            </button>
+                            <a href="${wpLink}" target="_blank" class="w-2/3 bg-sole-dark hover:bg-sole-red text-white font-extrabold py-2 text-[10px] uppercase tracking-wider transition-colors flex items-center justify-center gap-1.5">
+                                <i class="fa-brands fa-whatsapp text-xs"></i> Bilgi Al
+                            </a>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        // Ürün Detay Modal Aç/Kapa
+        function openProductModal(id) {
+            const p = products.find(item => item.id === id);
+            if (!p) return;
+
+            document.getElementById('modal-img').src = p.image;
+            document.getElementById('modal-cat').innerText = p.categoryName;
+            document.getElementById('modal-sub').innerText = p.subGroup;
+            document.getElementById('modal-title').innerText = p.name;
+            document.getElementById('modal-desc').innerText = p.desc;
+
+            const specsBox = document.getElementById('modal-specs-box');
+            if (p.category === 'sarf') {
+                specsBox.innerHTML = `
+                    <div class="flex justify-between">
+                        <span class="font-bold text-gray-500">Kategori:</span>
+                        <span class="font-black text-sole-dark">${p.categoryName}</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="font-bold text-gray-500">Ürün Kodu:</span>
+                        <span class="font-black text-sole-red">${p.code || 'SOLE-EDT'}</span>
+                    </div>
+                `;
+                const wpText = `Merhaba SOLE EDT, Sarf Malzemeler kataloğunuzdaki "${p.name}" (${p.code ? 'Kod: ' + p.code : p.subGroup}) ürünü hakkında detaylı bilgi ve teklif almak istiyorum.`;
+                document.getElementById('modal-wp-btn').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(wpText)}`;
+            } else {
+                specsBox.innerHTML = `
+                    <div class="flex justify-between">
+                        <span class="font-bold text-gray-500">Ebat / Ölçü:</span>
+                        <span class="font-black text-sole-dark">${p.ebat}</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="font-bold text-gray-500">Paket İçi:</span>
+                        <span class="font-black text-sole-dark">${p.paket}</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="font-bold text-gray-500">Koli İçi:</span>
+                        <span class="font-black text-sole-dark">${p.koli}</span>
+                    </div>
+                `;
+                const wpText = `Merhaba SOLE EDT, kataloğunuzdaki "${p.name}" (Ebat: ${p.ebat}, Paket İçi: ${p.paket}, Koli İçi: ${p.koli}) ürünü hakkında detaylı bilgi ve fiyat teklifi almak istiyorum.`;
+                document.getElementById('modal-wp-btn').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(wpText)}`;
+            }
+
+            document.getElementById('product-modal').classList.remove('hidden');
+        }
+
+        function closeProductModal() {
+            document.getElementById('product-modal').classList.add('hidden');
+        }
+
+        // Ana Kategori Filtreleme
+        function filterProducts(category, btnEl) {
+            currentCategory = category;
+            currentSubGroup = 'all';
+
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                btn.classList.remove('bg-sole-red', 'text-white');
+                btn.classList.add('bg-white/10', 'text-gray-200');
+            });
+            if (btnEl) {
+                btnEl.classList.remove('bg-white/10', 'text-gray-200');
+                btnEl.classList.add('bg-sole-red', 'text-white');
+            }
+
+            const subKagit = document.getElementById('sub-category-kagit');
+            const subSarf = document.getElementById('sub-category-sarf');
+            subKagit.classList.add('hidden');
+            subSarf.classList.add('hidden');
+
+            if (category === 'kagit') {
+                subKagit.classList.remove('hidden');
+                resetSubButtons(subKagit);
+            } else if (category === 'sarf') {
+                subSarf.classList.remove('hidden');
+                resetSubButtons(subSarf);
+            }
+
+            searchProducts();
+        }
+
+        function resetSubButtons(container) {
+            container.querySelectorAll('.sub-btn').forEach((b, idx) => {
+                if (idx === 0) {
+                    b.className = "sub-btn bg-sole-dark text-white px-3 py-1.5 text-[11px] font-bold uppercase transition-all";
+                } else {
+                    b.className = "sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all";
+                }
+            });
+        }
+
+        // Alt Grup Filtreleme
+        function filterSubGroup(subGroup, btnEl) {
+            currentSubGroup = subGroup;
+            const parent = btnEl.parentElement;
+            parent.querySelectorAll('.sub-btn').forEach(btn => {
+                btn.className = "sub-btn bg-white text-sole-dark hover:bg-sole-red hover:text-white border border-gray-200 px-3 py-1.5 text-[11px] font-bold uppercase transition-all";
+            });
+            if (btnEl) {
+                btnEl.className = "sub-btn bg-sole-dark text-white px-3 py-1.5 text-[11px] font-bold uppercase transition-all";
+            }
+            searchProducts();
+        }
+
+        function quickFilter(category) {
+            const buttons = document.querySelectorAll('.cat-btn');
+            const map = { 'all': 0, 'kagit': 1, 'sarf': 2, 'kimyasal': 3, 'sabun': 4 };
+            filterProducts(category, buttons[map[category]]);
+            document.getElementById('katalog').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function searchProducts() {
+            const query = document.getElementById('search-input').value.toLowerCase();
+            const filtered = products.filter(p => {
+                const matchCat = currentCategory === 'all' || p.category === currentCategory;
+                const matchSub = currentSubGroup === 'all' || p.subGroup === currentSubGroup;
+                const matchText = p.name.toLowerCase().includes(query)
+                    || p.subGroup.toLowerCase().includes(query)
+                    || (p.code && p.code.toLowerCase().includes(query))
+                    || (p.ebat && p.ebat.toLowerCase().includes(query));
+                return matchCat && matchSub && matchText;
+            });
+            renderProducts(filtered);
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        function sendContactForm(e) {
+            e.preventDefault();
+            const name = document.getElementById('contact-name').value;
+            const phone = document.getElementById('contact-phone').value;
+            const msg = document.getElementById('contact-msg').value;
+            const text = `Merhaba SOLE EDT, web sitenizden iletişim formu gönderildi:\n\nAd/Firma: ${name}\nTelefon: ${phone}\nMesaj: ${msg}`;
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, '_blank');
+        }
+
+        // Başlangıçta Ürünleri Yükle
+        renderProducts(products);
+    </script>
+</body>
+</html>
